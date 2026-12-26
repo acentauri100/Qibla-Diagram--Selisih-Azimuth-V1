@@ -1,0 +1,53 @@
+{
+  "clockwise_long_arc": {
+    "sweep": 359.21387181653705,
+    "path": "M -122.975 -58.078 A 136 136 0 1 1 -123.76 -56.386",
+    "turn": "359°12′49,94″",
+    "dir": "↻ UTSB · searah jarum jam"
+  },
+  "clockwise_animated_total": 359.21387181653716,
+  "reverse_drag_enabled": "PASS",
+  "reverse_slider_enabled": "PASS",
+  "bidirectional_buttons_and_wrap": "PASS",
+  "manual_overshoot_hint_UTSB_unchanged": "PASS",
+  "absolute_scale": "PASS",
+  "regression_114": {
+    "sun": 114.00011930705398,
+    "shadow": 294.00006138810886,
+    "q": 294.5000432409857
+  },
+  "actual_sample": {
+    "s": 115.28032142481027,
+    "b": 295.28032142481027,
+    "q": 294.4941932413473,
+    "arm": null,
+    "dec": -23.368565928181496,
+    "e": -0.32267747553123627,
+    "alt": 41.91746715388013,
+    "sunNeedle": {
+      "a": 115.28032142481027,
+      "tip": 115.28032142481027
+    },
+    "shadowNeedle": {
+      "a": 295.28032142481027,
+      "tip": 295.28032142481027
+    },
+    "manualNeedle": {
+      "a": 294.4941932413473,
+      "tip": 294.4941932413473
+    },
+    "target": 294.4941932413473
+  },
+  "mode_preserves_azimuths": "PASS",
+  "sun_and_shadow_start_to_qibla": "PASS",
+  "drag_angle": 0.5,
+  "drag_fixed_solar_needles": "PASS",
+  "time_change_preserves_manual_arm": "PASS",
+  "custom_kaaba": 293.3365871258766,
+  "reset_kaaba": 294.4941932413473,
+  "night_suppression": "PASS",
+  "GPS_mock_and_denial": "PASS",
+  "mobile_overflow": false,
+  "network_requests": [],
+  "errors": []
+}

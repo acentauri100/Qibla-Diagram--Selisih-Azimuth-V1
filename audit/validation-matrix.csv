@@ -1,0 +1,19 @@
+Test,Status,Notes
+Positions direct DE421,PASS,1512 reference positions; 713 altitude 5–85 degrees
+Shadow to Qibla turn,PASS,Max residual 0.007183 arcsec on daylight subset
+Declination,PASS,Max residual 0.000101 arcsec
+Equation of time,PASS,Max residual 0.000058 seconds
+Qibla spherical crosscheck,PASS,Equivalent independent mathematical formulation
+No shadow below horizon,PASS,693 samples
+DMS and time zone,PASS,Carry at 360 and invalid range; London DST; manual WIB
+Absolute needle geometry,PASS,SVG path 114 and 294 degrees
+Reference changes,PASS,Fixed sun and shadow; scale 0 true north
+UTSB angle normalization,PASS,All 1512 model sample turns nonnegative and below 360; wrap and equality checks
+Long clockwise arc,PASS,Over-350-degree SVG arc and monotonic clockwise animation
+Manual corrections,PASS,Bidirectional drag and relative slider; ±1°/±10° and crossing 0° checked; automatic animation remains clockwise
+Manual alidade,PASS,Bidirectional drag and both clockwise auto turns; changing time not moving manual pointer
+Custom Kaaba,PASS,Target changes without solar position change
+GPS simulated and denied,PASS,Not physical Android GPS
+Mobile viewport and offline,PASS,390px and 360px; no overflow or network requests
+Android physical GPS,NOT RUN,No actual device
+Field measurement,NOT RUN,No physical instrument

@@ -1,0 +1,9 @@
+Copyright Muhammad Thoyfur / SamawatLab.
+Seluruh hak atas rancangan, kode aplikasi dan karya orisinal dipertahankan.
+Penggunaan untuk belajar pribadi diperbolehkan. Modifikasi dan distribusi ulang
+memerlukan izin pemilik. Pemilik dapat menerbitkan repositori sendiri.
+Data GeoNames mengikuti CC BY 4.0, bukan pembatasan lisensi aplikasi.
+https://creativecommons.org/licenses/by/4.0/
+Atribusi: GeoNames, https://www.geonames.org/
+Data ephemeris: NASA/JPL DE421, provenance dan checksum di src/ephemeris-metadata.json.
+Skyfield-data digunakan saat menghasilkan tabel; lihat audit/Skyfield-data-LICENSE.txt.

@@ -1,0 +1,31 @@
+{
+  "kernel": "DE421",
+  "kernel_file": "de421.bsp",
+  "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc",
+  "skyfield": "1.55",
+  "jplephem": "2.24",
+  "source": "skyfield-data 7.0.0, bundled JPL de421.bsp",
+  "original": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/a_old_versions/de421.bsp",
+  "startTT": 2453732.5,
+  "endTT": 2470175.75,
+  "stepDays": 0.25,
+  "count": 65774,
+  "columns": [
+    "Sun geocentric apparent equator/equinox of date X (AU)",
+    "Y (AU)",
+    "Z (AU)",
+    "GAST minus nominal TT sidereal angle (deg)"
+  ],
+  "format": "float64 little endian",
+  "tableSha256": "3f901fbbd3ae254c504c0d48a4f010a0bf1442a5c9cf30946cabb18a8f0cf2f6",
+  "localRange": [
+    "2006-01-01",
+    "2050-12-31"
+  ],
+  "interpolation": "Catmull-Rom cubic (4 points) on continuous TT grid; UTC converted via leap dates; WGS84 parallax and first-order rotational aberration in JS; no refraction or polar motion",
+  "deltaT": {
+    "source": "Skyfield 1.55 built-in timescale: TT\u2212UT1 in seconds at same TT grid",
+    "format": "float32 little endian",
+    "sha256": "5a2e70c8c95809d6ff70cd2d9933a8584e3d5dd2a1a556c260c6418fe1ec7b92"
+  }
+}

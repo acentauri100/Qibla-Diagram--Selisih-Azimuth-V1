@@ -1,0 +1,17 @@
+{
+  "custom_kaaba": "PASS",
+  "maximum_declination_arcsec": 0.00010059708606124929,
+  "maximum_equation_of_time_seconds": 0.00005717541853300645,
+  "positions": 1512,
+  "daylight5to85": 713,
+  "night": 693,
+  "maximum_sun_azimuth_arcsec": 0.0071823361849965295,
+  "maximum_altitude_arcsec": 0.0014468758479324606,
+  "maximum_clockwise_shadow_to_qibla_arcsec": 0.007182335775723914,
+  "maximum_qibla_spherical_crosscheck_arcsec": 5.729816621169448e-9,
+  "turn_identity": "PASS",
+  "clockwise_only_0_360": "PASS",
+  "night_suppression": "PASS",
+  "DMS": "PASS",
+  "UTC_DST": "PASS"
+}

@@ -1,0 +1,10 @@
+Parameter,Metode,Source,Implementation
+Azimut kiblat,Azimut awal lingkaran besar bola; target sistem/custom,Thoyfur 2019 dan 2021 serta Hambali,astronomy.js azimuth
+Matahari,JPL DE421 turunan 6 jam TT; interpolasi kubik; WGS84; GAST,NASA JPL dan Skyfield,astronomy.js sunAt
+Deklinasi,Vektor tampak geosentrik ekuator tanggal,NASA JPL dan Skyfield,astronomy.js sunAt
+Equation of time,GAST minus RA tampak dan mean solar time UT1; deltaT grid 6 jam,USNO dan Skyfield,astronomy.js sunAt deltaTAt
+Azimut bayangan,Azimut Matahari + 180 mod 360,Geometri,model.js practiceModel
+Sudut putar,Azimut kiblat minus acuan mod 360 UTSB tanpa putar balik,Geometri,model.js practiceModel
+Panjang bayangan,H/tan h,Geometri,model.js practiceModel
+Koordinat SVG,x = r sin A; y = -r cos A; skala absolut,Geometri,app.js pt needle draw
+Jam lokal,UTC instant dan IANA / offset manual,Intl.DateTimeFormat,model.js localParts dan manualInstant
